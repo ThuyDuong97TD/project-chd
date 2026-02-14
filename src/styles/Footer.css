@@ -1,0 +1,112 @@
+.footer {
+    background: #041f4a;
+    color: white;
+    padding: 40px 80px;
+    font-family: Arial, sans-serif;
+    margin-top: 40px;
+  }
+  
+  /* ===== TOP ===== */
+  
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+  
+  .subscribe-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .subscribe-left span {
+    font-weight: 600;
+    font-size: 18px;
+  }
+  
+  .subscribe-left input {
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: none;
+    width: 250px;
+  }
+  
+  .subscribe-left button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .subscribe-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .social-circle {
+    width: 35px;
+    height: 35px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  
+  .footer-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 20px 0;
+  }
+  
+  /* ===== CONTENT ===== */
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+  }
+  
+  .footer-col {
+    flex: 1;
+  }
+  
+  .footer-col h3 {
+    margin-bottom: 15px;
+  }
+  
+  .footer-col p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+  
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-col li {
+    margin-bottom: 10px;
+    cursor: pointer;
+    opacity: 0.9;
+  }
+  
+  .footer-col li:hover {
+    opacity: 1;
+  }
+  
+  .footer-info p {
+    margin-bottom: 8px;
+  }
+  
+  .payment-logo,
+  .shipping-logo {
+    width: 80px;
+    margin-top: 10px;
+  }
+  

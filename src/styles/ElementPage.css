@@ -1,0 +1,71 @@
+.element-page {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease;
+  }
+  
+  .element-container {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .element-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  
+  .element-description {
+    margin-bottom: 40px;
+    font-size: 18px;
+    opacity: 0.8;
+  }
+  
+  .element-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+  }
+  
+  .element-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 40px 20px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .element-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.25);
+  }
+  
+  /* 🎨 Background theo nguyên tố */
+  
+  .fire-bg {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+  }
+  
+  .earth-bg {
+    background: linear-gradient(135deg, #56ab2f, #a8e063);
+    color: white;
+  }
+  
+  .air-bg {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+  }
+  
+  .water-bg {
+    background: linear-gradient(135deg, #2193b0, #6dd5ed);
+    color: white;
+  }
+  
